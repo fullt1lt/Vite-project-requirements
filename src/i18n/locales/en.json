@@ -1,0 +1,134 @@
+{
+  "settings": {
+    "group": "Page settings",
+    "language": "Language",
+    "theme": "Theme",
+    "system": "System",
+    "light": "Light",
+    "dark": "Dark"
+  },
+  "header": {
+    "course": "Frontend course"
+  },
+  "hero": {
+    "title": "Final project",
+    "description": "Build a website with at least two pages using HTML, SCSS and JavaScript. Fetch data from an API, display it on the site and deploy the project to GitHub Pages.",
+    "source": "Requirements on GitHub (RU)"
+  },
+  "overview": {
+    "title": "Your progress",
+    "navigation": "Assignment sections",
+    "hint": "Check off each item as you finish it. Your progress is saved in this browser.",
+    "complete": "All items checked. Open your published site and give it one final check."
+  },
+  "footer": {
+    "top": "Back to top",
+    "text": "Final project requirements"
+  },
+  "html": {
+    "title": "HTML and SCSS",
+    "scss": {
+      "title": "Variables and mixins",
+      "description": "Store recurring values in SCSS variables. Use @mixin to define shared styles, for example for buttons."
+    },
+    "root": {
+      "title": "CSS variables",
+      "description": "Define shared CSS variables in :root. For example, set background and text colors and use them with var()."
+    },
+    "flex": {
+      "title": "Flexbox",
+      "description": "Use display: flex to arrange items in a row or column, for example links in a navigation menu."
+    },
+    "grid": {
+      "title": "CSS Grid",
+      "description": "Use display: grid for a layout such as a product catalog or a photo gallery."
+    },
+    "media": {
+      "title": "Responsive layout",
+      "description": "Add media queries and test the layout at 1920, 1024, 768 and 320 px."
+    },
+    "animation": {
+      "title": "Animation and hover effects",
+      "description": "Use @keyframes and animation to animate an element. Add a :hover effect."
+    },
+    "position": {
+      "title": "Positioning",
+      "description": "Use relative, absolute, fixed or sticky positioning. For example, keep the header visible while scrolling with position: sticky."
+    },
+    "form": {
+      "title": "Form",
+      "description": "Add a form with an input field, a multiline textarea and a button."
+    },
+    "iframe": {
+      "title": "Embedded content",
+      "description": "Use an iframe to embed a YouTube video, a map from Google Maps or a 3D scene."
+    },
+    "fonts": {
+      "title": "Fonts",
+      "description": "Use Google Fonts or your own fonts."
+    },
+    "icons": {
+      "title": "Icons",
+      "description": "Use Font Awesome or your own SVG icons."
+    },
+    "images": {
+      "title": "Images",
+      "description": "Keep image files small. PNG, JPG and WebP are the preferred formats."
+    },
+    "popup": {
+      "title": "Dialog",
+      "description": "Create a custom modal or use a built-in dialog. You could use it to show product details."
+    },
+    "filter": {
+      "title": "Visual effects",
+      "description": "Apply filter or backdrop-filter with an effect such as blur(), grayscale() or contrast()."
+    },
+    "pages": {
+      "title": "Pages",
+      "description": "Create at least two pages, such as a home page and a catalog, and link them together."
+    },
+    "optional": "The video, audio and table elements are optional."
+  },
+  "js": {
+    "title": "JavaScript",
+    "vite": {
+      "title": "Vite",
+      "description": "Create the project with Vite and check that it starts with npm run dev."
+    },
+    "modules": {
+      "title": "Modules",
+      "description": "Split the main logic into JavaScript modules using import and export."
+    },
+    "dom": {
+      "title": "DOM updates",
+      "description": "Use JavaScript to update the page content. For example, add cards or update a list when a filter changes."
+    },
+    "events": {
+      "title": "Event handling",
+      "description": "Handle events such as clicks, text input, form submission (submit) or window resizing."
+    },
+    "validation": {
+      "title": "Form validation",
+      "description": "Check the data in the browser before submitting the form. If a field is invalid, tell the user how to fix it."
+    },
+    "storage": {
+      "title": "Browser storage",
+      "description": "Save user data in localStorage or sessionStorage. For example, restore the selected theme after a page reload."
+    },
+    "api": {
+      "title": "Asynchronous requests",
+      "description": "Fetch data from an API with async/await and display the result on the page. Logging it with console.log alone is insufficient."
+    }
+  },
+  "publish": {
+    "title": "Build and deployment",
+    "build": {
+      "title": "Local build",
+      "description": "Run npm run build followed by npm run preview. Open the local URL and test the pages, the form and data loading."
+    },
+    "pages": {
+      "title": "GitHub Pages",
+      "description": "Deploy the build to GitHub Pages. Open the public link and make sure the pages, styles and scripts load correctly."
+    }
+  }
+}

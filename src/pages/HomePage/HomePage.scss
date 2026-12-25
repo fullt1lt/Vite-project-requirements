@@ -1,0 +1,260 @@
+@use "@/styles/variables" as *;
+
+.assignment {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.65fr);
+  align-items: start;
+  gap: clamp(32px, 6vw, 88px);
+  padding: 48px 0 64px;
+}
+
+@media (min-width: 921px) and (min-height: 740px) {
+  .overview {
+    position: sticky;
+    top: 24px;
+  }
+}
+
+.overview h1 {
+  margin: 0;
+  font-size: clamp(42px, 4.7vw, 64px);
+  letter-spacing: -0.055em;
+  line-height: 1.03;
+  text-wrap: balance;
+}
+
+.description {
+  margin: 20px 0 24px;
+  color: var(--color-muted);
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.source {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 14px 20px;
+  background: var(--color-button);
+  color: var(--color-button-text);
+  border: 1px solid var(--color-button-border);
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 650;
+}
+
+.source svg {
+  flex-shrink: 0;
+}
+
+.source:hover {
+  background: var(--color-button-hover);
+}
+
+.progress {
+  margin-top: 36px;
+  padding: 24px;
+  border-radius: $radius-large;
+  background: var(--color-panel);
+}
+
+.progress__header,
+.progress__link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.progress h2 {
+  margin: 0;
+  font-size: 19px;
+  letter-spacing: -0.025em;
+}
+
+.counter {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  font-weight: 600;
+}
+
+.progress progress {
+  display: block;
+  width: 100%;
+  height: 8px;
+  margin: 16px 0;
+  accent-color: var(--color-accent);
+  border: 0;
+  border-radius: 8px;
+  overflow: hidden;
+  background: var(--color-track);
+}
+
+.progress progress::-webkit-progress-bar {
+  background: var(--color-track);
+}
+
+.progress progress::-webkit-progress-value {
+  background: var(--color-accent);
+}
+
+.progress progress::-moz-progress-bar {
+  background: var(--color-accent);
+}
+
+.progress__link {
+  min-height: 42px;
+  padding: 8px 0;
+  font-size: 15px;
+  font-weight: 550;
+}
+
+.progress__link:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.progress__link .counter {
+  color: var(--color-muted);
+  font-size: 14px;
+}
+
+.progress p {
+  margin: 12px 0 0;
+  padding-top: 16px;
+  border-top: 1px solid var(--color-track);
+  color: var(--color-muted);
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.requirements {
+  scroll-margin-top: 24px;
+  border: 1px solid var(--color-border);
+  border-radius: $radius-large;
+  background: var(--color-surface);
+}
+
+.requirements + .requirements {
+  margin-top: 28px;
+}
+
+.requirements h2 {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 0;
+  padding: 24px 28px;
+  border-bottom: 1px solid var(--color-border);
+  font-size: clamp(23px, 2.2vw, 30px);
+  letter-spacing: -0.035em;
+}
+
+.section-number {
+  padding: 6px 9px;
+  border-radius: 8px;
+  background: var(--color-panel);
+  color: var(--color-accent);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+
+.requirements ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.requirements li + li {
+  border-top: 1px solid var(--color-border);
+}
+
+.requirement {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 20px 28px;
+  cursor: pointer;
+}
+
+.requirement:hover {
+  background: var(--color-hover);
+}
+
+.requirements li:last-child .requirement {
+  border-radius: 0 0 20px 20px;
+}
+
+.requirement input {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  margin: 2px 0 0;
+  accent-color: var(--color-accent);
+  cursor: pointer;
+}
+
+.requirement strong {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 17px;
+  line-height: 1.4;
+}
+
+.requirement input:checked + span strong {
+  color: var(--color-muted);
+  text-decoration: line-through;
+}
+
+.requirement span span,
+.optional {
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--color-muted);
+}
+
+.optional {
+  margin: 0 28px 24px;
+  padding: 14px 16px;
+  border-radius: 12px;
+  background: var(--color-panel);
+}
+
+@media (max-width: 920px) {
+  .assignment {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: 32px 0;
+  }
+
+  .progress {
+    margin-top: 24px;
+  }
+}
+
+@media (max-width: 600px) {
+  .overview h1 {
+    font-size: 38px;
+  }
+
+  .description {
+    font-size: 16px;
+  }
+
+  .progress,
+  .requirement,
+  .requirements h2 {
+    padding: 18px 16px;
+  }
+
+  .requirement {
+    gap: 12px;
+    overflow-wrap: anywhere;
+  }
+
+  .optional {
+    margin: 0 16px 16px;
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "settings": {
+    "group": "Nastavení stránky",
+    "language": "Jazyk",
+    "theme": "Motiv",
+    "system": "Systémový",
+    "light": "Světlý",
+    "dark": "Tmavý"
+  },
+  "header": {
+    "course": "Kurz frontendu"
+  },
+  "hero": {
+    "title": "Závěrečný projekt",
+    "description": "Vytvořte web s alespoň dvěma stránkami pomocí HTML, SCSS a JavaScriptu. Načtěte data z API, zobrazte je na webu a publikujte projekt na GitHub Pages.",
+    "source": "Požadavky na GitHubu (RU)"
+  },
+  "overview": {
+    "title": "Váš postup",
+    "navigation": "Části zadání",
+    "hint": "Odškrtávejte splněné body. Váš postup se ukládá v tomto prohlížeči.",
+    "complete": "Všechny body jsou zaškrtnuté. Otevřete odkaz na zveřejněný web a ještě jednou ho zkontrolujte."
+  },
+  "footer": {
+    "top": "Zpět nahoru",
+    "text": "Požadavky na závěrečný projekt"
+  },
+  "html": {
+    "title": "HTML a SCSS",
+    "scss": {
+      "title": "Proměnné a mixiny",
+      "description": "Uložte opakující se hodnoty do proměnných SCSS. Pro společné styly, například pro tlačítka, vytvořte mixin pomocí @mixin."
+    },
+    "root": {
+      "title": "CSS proměnné",
+      "description": "V selektoru :root definujte společné CSS proměnné. Nastavte například barvu pozadí a textu a použijte je pomocí var()."
+    },
+    "flex": {
+      "title": "Flexbox",
+      "description": "Pomocí display: flex uspořádejte prvky do řádku nebo sloupce, například odkazy v nabídce."
+    },
+    "grid": {
+      "title": "CSS Grid",
+      "description": "Použijte display: grid pro rozvržení katalogu produktů nebo fotogalerie."
+    },
+    "media": {
+      "title": "Responzivní rozvržení",
+      "description": "Nastavte mediální dotazy a ověřte rozvržení při šířkách 1920, 1024, 768 a 320 px."
+    },
+    "animation": {
+      "title": "Animace a efekty při najetí myší",
+      "description": "Vytvořte animaci pomocí @keyframes a animation. Přidejte efekt při najetí myší (:hover)."
+    },
+    "position": {
+      "title": "Pozicování",
+      "description": "Použijte hodnotu relative, absolute, fixed nebo sticky. Například pomocí position: sticky můžete při posouvání stránky udržet záhlaví na obrazovce."
+    },
+    "form": {
+      "title": "Formulář",
+      "description": "Přidejte formulář (form) s polem input, víceřádkovým polem textarea a tlačítkem button."
+    },
+    "iframe": {
+      "title": "Vložený obsah",
+      "description": "Pomocí prvku iframe vložte video z YouTube, mapu z Google Maps nebo 3D scénu."
+    },
+    "fonts": {
+      "title": "Písma",
+      "description": "Použijte písma ze služby Google Fonts nebo vlastní písma."
+    },
+    "icons": {
+      "title": "Ikony",
+      "description": "Použijte ikony z Font Awesome nebo vlastní ikony ve formátu SVG."
+    },
+    "images": {
+      "title": "Obrázky",
+      "description": "Zvolte obrázky s malou velikostí souboru. Doporučené formáty jsou PNG, JPG a WebP."
+    },
+    "popup": {
+      "title": "Dialogové okno",
+      "description": "Vytvořte vlastní modální okno nebo použijte vestavěné dialogové okno. Můžete v něm zobrazit například podrobnosti o produktu."
+    },
+    "filter": {
+      "title": "Vizuální efekty",
+      "description": "Použijte filter nebo backdrop-filter s efektem, jako je blur(), grayscale() nebo contrast()."
+    },
+    "pages": {
+      "title": "Stránky webu",
+      "description": "Vytvořte alespoň dvě stránky, například úvodní stránku a katalog, a propojte je odkazy."
+    },
+    "optional": "Prvky video, audio a table jsou nepovinné."
+  },
+  "js": {
+    "title": "JavaScript",
+    "vite": {
+      "title": "Vite",
+      "description": "Vytvořte projekt pomocí Vite a ověřte, že ho lze spustit příkazem npm run dev."
+    },
+    "modules": {
+      "title": "Moduly",
+      "description": "Rozdělte hlavní logiku do samostatných modulů JavaScriptu a propojte je pomocí import a export."
+    },
+    "dom": {
+      "title": "Práce s DOM",
+      "description": "Měňte obsah stránky pomocí JavaScriptu. Například přidejte karty nebo aktualizujte seznam po změně filtru."
+    },
+    "events": {
+      "title": "Zpracování událostí",
+      "description": "Zpracujte události, například kliknutí, zadávání textu, odeslání formuláře (submit) nebo změnu velikosti okna."
+    },
+    "validation": {
+      "title": "Kontrola formuláře",
+      "description": "Před odesláním formuláře ověřte údaje v prohlížeči. Pokud je některé pole vyplněné nesprávně, poraďte uživateli, co má opravit."
+    },
+    "storage": {
+      "title": "Úložiště v prohlížeči",
+      "description": "Uložte uživatelská data do localStorage nebo sessionStorage. Po opětovném načtení stránky například obnovte vybraný motiv."
+    },
+    "api": {
+      "title": "Asynchronní požadavky",
+      "description": "Načtěte data z API pomocí async/await a zobrazte výsledek na stránce. Samotný výpis přes console.log nestačí."
+    }
+  },
+  "publish": {
+    "title": "Sestavení a nasazení",
+    "build": {
+      "title": "Místní sestavení",
+      "description": "Spusťte npm run build a potom npm run preview. Otevřete místní adresu a vyzkoušejte stránky, formulář i načítání dat."
+    },
+    "pages": {
+      "title": "GitHub Pages",
+      "description": "Publikujte sestavený projekt na GitHub Pages. Otevřete veřejný odkaz a ověřte, že se správně načítají stránky, styly i skripty."
+    }
+  }
+}
